@@ -11,3 +11,6 @@ steering:
 
 publicity:
   - { name: Romain Jacob, affiliation: ETH Zürich }
+
+web:
+  - { name: Geerd-Dietger Hoffmann, affiliation: Green Coding Solutions }

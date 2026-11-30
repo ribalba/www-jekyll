@@ -11,6 +11,10 @@ permalink: /organizers/
 
 {% include people.html people=site.data.people.publicity %}
 
+## Web chair
+
+{% include people.html people=site.data.people.web %}
+
 ## Program chairs
 
 {% for edition in site.data.editions %}{% if edition.chairs.size > 0 %}
